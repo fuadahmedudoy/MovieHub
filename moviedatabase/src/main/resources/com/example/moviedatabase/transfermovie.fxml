@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" styleClass="centre" stylesheets="@transferpage.css" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.moviedatabase.Transfermovie">
+   <children>
+      <Button layoutX="448.0" layoutY="265.0" mnemonicParsing="false" onAction="#transferMovie" stylesheets="@transferpage.css" text="Transfer" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="15.0" />
+         </font>
+         <styleClass>
+            <String fx:value="buttons" />
+            <String fx:value="button" />
+         </styleClass></Button>
+      <Button layoutX="24.0" layoutY="32.0" mnemonicParsing="false" onAction="#goBack" stylesheets="@transferpage.css" text="Go Back" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+         <styleClass>
+            <String fx:value="buttons" />
+            <String fx:value="button" />
+         </styleClass></Button>
+      <Label layoutX="82.0" layoutY="129.0" prefHeight="25.0" prefWidth="150.0" text="Enter Movie Name" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="16.0" />
+         </font>
+      </Label>
+      <Label layoutX="58.0" layoutY="170.0" prefHeight="25.0" prefWidth="209.0" text="Enter Production Company" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="16.0" />
+         </font>
+      </Label>
+      <Label fx:id="notice" layoutX="134.0" layoutY="278.0" prefHeight="49.0" prefWidth="277.0" text="       " textFill="#2640c0">
+         <font>
+            <Font name="System Bold" size="16.0" />
+         </font>
+      </Label>
+      <ChoiceBox fx:id="movieTitle" layoutX="298.0" layoutY="129.0" prefWidth="150.0" styleClass="buttons" stylesheets="@transferpage.css" />
+      <ChoiceBox fx:id="productionCompanyName" layoutX="298.0" layoutY="170.0" prefWidth="150.0" styleClass="buttons" stylesheets="@transferpage.css" />
+   </children>
+</AnchorPane>

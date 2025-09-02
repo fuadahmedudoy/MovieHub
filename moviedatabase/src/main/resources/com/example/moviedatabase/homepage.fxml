@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="455.0" prefWidth="353.0" stylesheets="@homepageStyle.css" xmlns="http://javafx.com/javafx/18" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.moviedatabase.Homepage">
+   <children>
+      <AnchorPane layoutY="-6.0" prefHeight="78.0" prefWidth="377.0" style="-fx-background-color: #2e354f;">
+         <children>
+            <Circle fx:id="close" fill="#fa4771" layoutX="19.0" layoutY="43.0" radius="5.0" stroke="#fa4771" strokeType="INSIDE" />
+            <Circle fx:id="min" fill="#ffc965" layoutX="40.0" layoutY="43.0" radius="5.0" stroke="#ffc965" strokeType="INSIDE" />
+            <Circle fill="#42cf9b" layoutX="61.0" layoutY="43.0" radius="5.0" stroke="#42cf9b" strokeType="INSIDE" />
+            <Label layoutX="89.0" layoutY="23.0" prefHeight="40.0" prefWidth="246.0" text="                Movie UI" textFill="WHITE">
+               <font>
+                  <Font name="Bauhaus 93" size="18.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+      <AnchorPane layoutY="72.0" prefHeight="343.0" prefWidth="377.0" style="-fx-background-color: #2e354f;">
+         <children>
+            <ImageView fitHeight="98.0" fitWidth="113.0" layoutX="132.0" layoutY="25.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@movieicon.png" />
+               </image>
+            </ImageView>
+            <TextField fx:id="productionCompany" layoutX="112.0" layoutY="156.0" prefHeight="31.0" prefWidth="169.0" promptText="Enter Username" />
+            <PasswordField fx:id="CompanyPassword" layoutX="112.0" layoutY="212.0" prefHeight="31.0" prefWidth="169.0" promptText="Enter Password" />
+            <ImageView fitHeight="25.0" fitWidth="25.0" layoutX="69.0" layoutY="159.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@user.png" />
+               </image>
+            </ImageView>
+            <ImageView fitHeight="25.0" fitWidth="25.0" layoutX="69.0" layoutY="215.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@passwordicon.png" />
+               </image>
+            </ImageView>
+            <Label fx:id="errorMessage" layoutX="44.0" layoutY="289.0" prefHeight="40.0" prefWidth="328.0" textFill="#ef0000">
+               <font>
+                  <Font name="System Bold" size="16.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+      <Button layoutY="415.0" mnemonicParsing="false" onAction="#login" prefHeight="40.0" prefWidth="377.0" stylesheets="@homepageStyle.css" text="Log In" textFill="#fffefe">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Button>
+      <AnchorPane layoutX="-215.0" layoutY="92.0" prefHeight="200.0" prefWidth="200.0" />
+   </children>
+</AnchorPane>

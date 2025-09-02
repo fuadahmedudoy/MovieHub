@@ -1,0 +1,9 @@
+.root{
+    -fx-background-image:url("profitscene.jpg")
+}
+.button{
+    -fx-background-color: #2c344b;
+}
+.button:hover{
+    -fx-background-color:#257d33;
+}

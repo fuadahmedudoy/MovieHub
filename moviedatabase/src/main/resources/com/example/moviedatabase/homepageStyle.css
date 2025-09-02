@@ -1,0 +1,9 @@
+/*.linear-grad{
+    -fx-background-color: linear-gradient(to bottom left,#6F4CBB, #431FA0 )
+}*/
+.button{
+    -fx-background-color: #43bb73;
+}
+.button:hover{
+    -fx-background-color:red;
+}

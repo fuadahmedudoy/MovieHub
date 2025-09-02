@@ -1,0 +1,11 @@
+.centre{
+   -fx-background-color: linear-gradient(from 11.6719% 21.4511% to 57.4132% 49.8423%, #000000 0.0%, #2e354f 100.0%)
+
+}
+.button{
+    -fx-background-radius: 10 10 10 10;
+    -fx-background-color: #595855
+}
+.button:hover{
+    -fx-background-color:#257d33;
+}

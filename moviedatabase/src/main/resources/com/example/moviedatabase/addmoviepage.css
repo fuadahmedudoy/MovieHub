@@ -1,0 +1,20 @@
+.centre{
+   -fx-background-color: linear-gradient(from 11.6719% 21.4511% to 57.4132% 49.8423%, #000000 0.0%, #2e354f 100.0%)
+
+}
+.background{
+    -fx-background-color: radial-gradient(focus-angle 0.0deg, focus-distance 0.0% , center 50.0% 50.0%, radius 50.0%, #000000 0.0%, #e5dfd2f2 100.0%)
+}
+.test{
+    -fx-background-color: radial-gradient(focus-angle 0.0deg, focus-distance 0.0% , center 50.0% 50.0%, radius 50.0%, #000000 0.0%, #39ae3cf2 100.0%)
+}
+.image{
+    -fx-background-image: url("bg.jpg")
+ }
+ .button{
+    -fx-background-color: #403938
+    -fx-background-radius:10 10 10 10
+ }
+.button:hover{
+    -fx-background-color:#257d33;
+}
